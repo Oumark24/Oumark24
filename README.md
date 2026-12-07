@@ -28,7 +28,7 @@ Most of what I make starts from a problem I actually have: a schedule that has t
 
 Static sites I've built for real restaurants and bakeries around NYC — no backend, deployed on GitHub Pages, with menus, `localStorage` pickup carts, phone-based checkout, delivery-app handoffs, and `Restaurant`/`Bakery` JSON-LD for search results.
 
-- [Macca Restaurant](https://github.com/Oumark24/Macca-test-run) — Yemeni restaurant, Morris Park Ave · [live](https://oumark24.github.io/Macca-test-run/)
+- **Macca Restaurant** — Yemeni restaurant, Morris Park Ave · [live](https://oumark24.github.io/Macca-test-run/)
 - [Morris Park Bake Shop](https://github.com/Oumark24/Morris-Park-Bakery-Test) — custom cake inquiry form · [live](https://oumark24.github.io/Morris-Park-Bakery-Test/)
 - [Bar Mario](https://github.com/Oumark24/Bar-Mario-Test-Run) — Red Hook bar and restaurant · [live](https://oumark24.github.io/Bar-Mario-Test-Run/)
 
